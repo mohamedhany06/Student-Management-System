@@ -1,0 +1,8 @@
+build/
+release/
+debug/
+*.o
+*.exe
+*.cbp.user
+Makefile
+.qmake.stash
